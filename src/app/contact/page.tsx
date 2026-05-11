@@ -24,7 +24,7 @@ export default function Contact() {
           <Link href="https://www.linkedin.com/in/aslam-boura%C3%AFma-38ba6837b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer">
             🔗 LinkedIn
           </Link>
-          <Link href="https://whatsapp.com/dl/" target="_blank" rel="noopener noreferrer">
+          <Link href="https://wa.me/2290144229896" target="_blank" rel="noopener noreferrer">
             📱 WhatsApp
           </Link>
           <Link href="https://github.com/Aslam-06" target="_blank" rel="noopener noreferrer">
