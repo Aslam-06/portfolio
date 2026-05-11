@@ -9,7 +9,7 @@ export default function Contact() {
       <div className="contact-info">
         <div className="info-item">
           <span>📧 Email:</span>
-          <Link href="mailto:aslamomonlabake@gmail.com"> aslamomonlabake@gmail.com</Link>
+          <Link href="mailto:aslambouraima@gmail.com"> aslambouraima@gmail.com</Link>
         </div>
 
         <div className="info-item">
