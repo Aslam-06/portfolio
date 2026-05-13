@@ -21,7 +21,7 @@ export default function Contact() {
       <div className="social-links">
         <h2>Follow Me</h2>
         <div className="links">
-          <Link href="https://www.linkedin.com/in/aslam-boura%C3%AFma-38ba6837b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer">
+          <Link href="https://www.linkedin.com/in/aslam-bouraima-full-stack-web-and-mobile-developer-38ba6837b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">
             🔗 LinkedIn
           </Link>
           <Link href="https://wa.me/2290144229896" target="_blank" rel="noopener noreferrer">
